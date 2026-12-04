@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "9a942d7abf7f0cba79c9",
   "position": {
-    "x": 556,
-    "y": 134,
-    "z": 1700,
-    "height": 262,
-    "width": 352,
-    "tabOrder": 1700
+    "x": 372.756818669912,
+    "y": 160.53833488438687,
+    "z": 7000,
+    "height": 262.79905505046889,
+    "width": 373.85639630610638,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Admission.TypeOfAdmission",
               "nativeQueryRef": "TypeOfAdmission",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Average LOS"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Average LOS",
-              "nativeQueryRef": "Average LOS"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average Cost per Discharge",
               "nativeQueryRef": "Average Cost per Discharge"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Average LOS"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Average LOS",
+              "nativeQueryRef": "Average LOS"
             }
           ]
         }

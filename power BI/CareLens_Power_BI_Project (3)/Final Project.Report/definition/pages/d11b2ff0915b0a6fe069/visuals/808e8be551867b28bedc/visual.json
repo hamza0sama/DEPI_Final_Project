@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "808e8be551867b28bedc",
   "position": {
-    "x": 1006,
-    "y": 134,
-    "z": 1800,
-    "height": 262,
-    "width": 262,
-    "tabOrder": 1800
+    "x": 822.484071873434,
+    "y": 157.23960197580357,
+    "z": 8000,
+    "height": 261.6994774142745,
+    "width": 279.29271959338536,
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Patient.Ethnicity",
               "nativeQueryRef": "Ethnicity",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Total Discharges"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Total Discharges",
-              "nativeQueryRef": "Total Discharges"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average LOS",
               "nativeQueryRef": "Average LOS"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Total Discharges"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Total Discharges",
+              "nativeQueryRef": "Total Discharges"
             }
           ]
         }

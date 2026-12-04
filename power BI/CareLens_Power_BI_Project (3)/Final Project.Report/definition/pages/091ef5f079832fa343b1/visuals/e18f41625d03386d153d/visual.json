@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e18f41625d03386d153d",
   "position": {
-    "x": 468,
-    "y": 188,
-    "z": 2000,
-    "height": 244,
-    "width": 264,
-    "tabOrder": 2000
+    "x": 426.63612284343907,
+    "y": 217.71637196649723,
+    "z": 10000,
+    "height": 235.30961414560812,
+    "width": 329.87329085832914,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Facility.Facility_County",
               "nativeQueryRef": "Facility_County",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Total Costs"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Total Costs",
-              "nativeQueryRef": "Total Costs"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average Cost per Discharge",
               "nativeQueryRef": "Average Cost per Discharge"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Total Costs"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Total Costs",
+              "nativeQueryRef": "Total Costs"
             }
           ]
         }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e748da8ba028e178a62b",
   "position": {
-    "x": 196,
-    "y": 342,
-    "z": 1900,
-    "height": 252,
-    "width": 440,
-    "tabOrder": 1900
+    "x": 15.394086906722027,
+    "y": 383.75259503185629,
+    "z": 9000,
+    "height": 323.27582504116259,
+    "width": 663.04531462524164,
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "tableEx",
@@ -28,8 +28,8 @@
               },
               "queryRef": "gold Dim_Facility.Facility_Name",
               "nativeQueryRef": "Facility_Name",
-              "displayName": "Facility",
-              "active": true
+              "active": true,
+              "displayName": "Facility"
             },
             {
               "field": {
@@ -44,8 +44,8 @@
               },
               "queryRef": "gold Fact_Discharges.Discharges Previous Year",
               "nativeQueryRef": "Discharges Previous Year",
-              "displayName": "Prior year",
-              "active": true
+              "active": true,
+              "displayName": "Prior year"
             },
             {
               "field": {
@@ -60,8 +60,8 @@
               },
               "queryRef": "gold Fact_Discharges.Discharges Current Year",
               "nativeQueryRef": "Discharges Current Year",
-              "displayName": "Latest year",
-              "active": true
+              "active": true,
+              "displayName": "Latest year"
             },
             {
               "field": {
@@ -76,8 +76,8 @@
               },
               "queryRef": "gold Fact_Discharges.Discharges YoY %",
               "nativeQueryRef": "Discharges YoY %",
-              "displayName": "Change %",
-              "active": true
+              "active": true,
+              "displayName": "Change %"
             }
           ]
         }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c43cf8fcf63c4317f49c",
   "position": {
-    "x": 196,
-    "y": 404,
-    "z": 1800,
-    "height": 284,
-    "width": 352,
-    "tabOrder": 1800
+    "x": 12.095353998138735,
+    "y": 417.83950175388361,
+    "z": 1000,
+    "height": 294.68680650010737,
+    "width": 351.86484358221776,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "scatterChart",
@@ -32,6 +32,24 @@
             }
           ]
         },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Total Discharges"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Total Discharges",
+              "nativeQueryRef": "Total Discharges"
+            }
+          ]
+        },
         "X": {
           "projections": [
             {
@@ -47,6 +65,7 @@
               },
               "queryRef": "gold Fact_Discharges.Average Total Cost",
               "nativeQueryRef": "Average Total Cost",
+              "active": true,
               "displayName": "Avg cost per discharge ($ thousands)"
             }
           ]
@@ -67,24 +86,6 @@
               "queryRef": "gold Fact_Discharges.Average Total Charge",
               "nativeQueryRef": "Average Total Charge",
               "displayName": "Avg charge per discharge ($ thousands)"
-            }
-          ]
-        },
-        "Size": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Total Discharges"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Total Discharges",
-              "nativeQueryRef": "Total Discharges"
             }
           ]
         }

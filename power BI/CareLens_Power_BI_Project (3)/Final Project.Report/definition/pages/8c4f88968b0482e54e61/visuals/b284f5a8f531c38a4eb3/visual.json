@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "b284f5a8f531c38a4eb3",
   "position": {
-    "x": 18,
-    "y": 280,
-    "z": 800,
-    "height": 56,
-    "width": 160,
-    "tabOrder": 800
+    "x": 0,
+    "y": 193.9391257606807,
+    "z": 3000,
+    "height": 64.6001861264228,
+    "width": 160.53833488438687,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "slicer",
@@ -28,8 +28,8 @@
               },
               "queryRef": "gold Dim_Severity.AprSeverityOfIllnessDescription",
               "nativeQueryRef": "AprSeverityOfIllnessDescription",
-              "displayName": "Severity of illness",
-              "active": true
+              "active": true,
+              "displayName": "Severity of illness"
             }
           ]
         }
@@ -122,5 +122,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "parentGroupName": "4d6cd5a2c77e43e3c47a"
 }

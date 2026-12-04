@@ -4,5 +4,17 @@
   "displayName": "02 Cost and Charges",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "46ac0f87612f107a1d96",
+      "target": "dc6c786bb3b6e7049ab9",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ce85475cfadaf1f7352f",
+      "target": "c1c7199d59d968b47e55",
+      "type": "NoFilter"
+    }
+  ]
 }

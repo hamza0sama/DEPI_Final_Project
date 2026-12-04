@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "3a08c99063ceb148789e",
   "position": {
-    "x": 196,
-    "y": 404,
-    "z": 1900,
-    "height": 284,
-    "width": 352,
-    "tabOrder": 1900
+    "x": 12.095353998138735,
+    "y": 426.63612284343907,
+    "z": 9000,
+    "height": 284.79060777435751,
+    "width": 391.44963848521729,
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Payment.PaymentTypology1",
               "nativeQueryRef": "PaymentTypology1",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Total Discharges"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Total Discharges",
-              "nativeQueryRef": "Total Discharges"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average LOS",
               "nativeQueryRef": "Average LOS"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Total Discharges"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Total Discharges",
+              "nativeQueryRef": "Total Discharges"
             }
           ]
         }

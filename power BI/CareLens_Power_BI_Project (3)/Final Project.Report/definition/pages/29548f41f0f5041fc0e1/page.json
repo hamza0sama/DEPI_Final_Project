@@ -4,5 +4,12 @@
   "displayName": "06 Severity and Clinical Complexity",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "9173c4e3f39de79007cf",
+      "target": "8c783b13787c3ba0d5c0",
+      "type": "DataFilter"
+    }
+  ]
 }

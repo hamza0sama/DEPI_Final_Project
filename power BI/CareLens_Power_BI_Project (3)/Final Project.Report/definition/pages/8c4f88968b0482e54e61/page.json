@@ -4,5 +4,12 @@
   "displayName": "09 Neonatal Care",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "0859d8fa067ff97ee0d7",
+      "target": "b4370b3eea92af358963",
+      "type": "NoFilter"
+    }
+  ]
 }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "56efb018195ccfabb8d8",
   "position": {
-    "x": 20,
-    "y": 72,
-    "z": 400,
-    "height": 20,
-    "width": 156,
-    "tabOrder": 400
+    "x": 2.4087320153116716,
+    "y": 0,
+    "z": 0,
+    "height": 25.709549047711512,
+    "width": 156.12796232642879,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "textbox",
@@ -24,10 +24,10 @@
                   {
                     "value": "FILTERS",
                     "textStyle": {
-                      "fontSize": "8pt",
                       "fontWeight": "bold",
-                      "color": "#64748B",
-                      "fontFamily": "Segoe UI Semibold"
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontSize": "8pt",
+                      "color": "#64748b"
                     }
                   }
                 ]
@@ -79,5 +79,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "parentGroupName": "f4b8f0cb21a6f0b54368"
 }

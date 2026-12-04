@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "59550369444109bc4cf3",
   "position": {
-    "x": 916,
-    "y": 134,
-    "z": 1700,
-    "height": 262,
-    "width": 352,
-    "tabOrder": 1700
+    "x": 742.2149044312406,
+    "y": 158.339179611998,
+    "z": 8000,
+    "height": 251.80327868852459,
+    "width": 356.26315412699552,
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Facility.Facility_Type",
               "nativeQueryRef": "Facility_Type",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Average Cost per Discharge"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Average Cost per Discharge",
-              "nativeQueryRef": "Average Cost per Discharge"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average LOS",
               "nativeQueryRef": "Average LOS"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Average Cost per Discharge"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Average Cost per Discharge",
+              "nativeQueryRef": "Average Cost per Discharge"
             }
           ]
         }

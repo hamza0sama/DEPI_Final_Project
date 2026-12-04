@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "516091aec0a5139c051e",
   "position": {
-    "x": 916,
-    "y": 188,
-    "z": 2300,
+    "x": 733.4182833416852,
+    "y": 221.01510487508054,
+    "z": 13000,
     "height": 244,
     "width": 352,
-    "tabOrder": 2300
+    "tabOrder": 13000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Facility.Facility_Name",
               "nativeQueryRef": "Facility_Name",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Total Discharges"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Total Discharges",
-              "nativeQueryRef": "Total Discharges"
             }
           ]
         },
@@ -93,6 +75,24 @@
               },
               "queryRef": "gold Fact_Discharges.Cost-to-Charge Ratio",
               "nativeQueryRef": "Cost-to-Charge Ratio"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Total Discharges"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Total Discharges",
+              "nativeQueryRef": "Total Discharges"
             }
           ]
         }

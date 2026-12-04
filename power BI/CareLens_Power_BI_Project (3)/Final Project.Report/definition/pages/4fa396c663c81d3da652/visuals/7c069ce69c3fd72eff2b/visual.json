@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "7c069ce69c3fd72eff2b",
   "position": {
-    "x": 916,
-    "y": 134,
-    "z": 1700,
-    "height": 262,
-    "width": 352,
-    "tabOrder": 1700
+    "x": 734.51786097787965,
+    "y": 153.94086906722026,
+    "z": 7000,
+    "height": 261.6994774142745,
+    "width": 363.96019758035652,
+    "tabOrder": 7000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Diagnosis.CcsrDiagnosisDescription",
               "nativeQueryRef": "CcsrDiagnosisDescription",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Ranked Average Cost per Discharge"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Ranked Average Cost per Discharge",
-              "nativeQueryRef": "Ranked Average Cost per Discharge"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average LOS",
               "nativeQueryRef": "Average LOS"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Ranked Average Cost per Discharge"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Ranked Average Cost per Discharge",
+              "nativeQueryRef": "Ranked Average Cost per Discharge"
             }
           ]
         }

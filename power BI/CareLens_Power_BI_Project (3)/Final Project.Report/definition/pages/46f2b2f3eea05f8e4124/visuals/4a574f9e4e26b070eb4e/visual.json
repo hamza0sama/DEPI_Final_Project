@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "4a574f9e4e26b070eb4e",
   "position": {
-    "x": 1004,
-    "y": 404,
-    "z": 2000,
-    "height": 284,
-    "width": 264,
-    "tabOrder": 2000
+    "x": 833.47984823537831,
+    "y": 417.83950175388361,
+    "z": 10000,
+    "height": 294.68680650010737,
+    "width": 434.33316629680007,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Diagnosis.CcsrDiagnosisDescription",
               "nativeQueryRef": "CcsrDiagnosisDescription",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Total Costs"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Total Costs",
-              "nativeQueryRef": "Total Costs"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average Cost per Discharge",
               "nativeQueryRef": "Average Cost per Discharge"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Total Costs"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Total Costs",
+              "nativeQueryRef": "Total Costs"
             }
           ]
         }

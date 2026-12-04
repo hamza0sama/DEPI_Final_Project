@@ -1,58 +1,18 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "098b7e5c0c2f42e5098e",
   "position": {
-    "x": 916,
-    "y": 404,
-    "z": 2100,
-    "height": 284,
-    "width": 352,
-    "tabOrder": 2100
+    "x": 885.15999713651661,
+    "y": 435.43274393299447,
+    "z": 11000,
+    "height": 274.89440904860766,
+    "width": 391.44963848521729,
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Rows": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Dim_Admission"
-                    }
-                  },
-                  "Property": "TypeOfAdmission"
-                }
-              },
-              "queryRef": "gold Dim_Admission.TypeOfAdmission",
-              "nativeQueryRef": "TypeOfAdmission",
-              "displayName": "Admission type",
-              "active": true
-            }
-          ]
-        },
-        "Values": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Mortality Share"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Mortality Share",
-              "nativeQueryRef": "Mortality Share",
-              "displayName": "Expired %",
-              "active": true
-            }
-          ]
-        },
         "Columns": {
           "projections": [
             {
@@ -71,8 +31,86 @@
               "active": true
             }
           ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Dim_Admission"
+                    }
+                  },
+                  "Property": "TypeOfAdmission"
+                }
+              },
+              "queryRef": "gold Dim_Admission.TypeOfAdmission",
+              "nativeQueryRef": "TypeOfAdmission",
+              "active": true,
+              "displayName": "Admission type"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Mortality Share"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Mortality Share",
+              "nativeQueryRef": "Mortality Share",
+              "active": true,
+              "displayName": "Expired %"
+            }
+          ]
         }
       }
+    },
+    "objects": {
+      "subTotals": [
+        {
+          "properties": {
+            "columnSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "rowSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "styleSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "gold Fact_Discharges.Mortality Share"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "title": [
@@ -95,7 +133,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "10D"
                 }
               }
             },
@@ -107,6 +145,41 @@
                       "Value": "'#0F172A'"
                     }
                   }
+                }
+              }
+            },
+            "heading": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Normal'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "italic": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "underline": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'left'"
                 }
               }
             }

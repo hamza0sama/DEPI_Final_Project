@@ -1,37 +1,18 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "fafcfdf007bf7b3ff5da",
   "position": {
-    "x": 740,
-    "y": 188,
-    "z": 2100,
-    "height": 244,
-    "width": 528,
-    "tabOrder": 2100
+    "x": 764.20645715512921,
+    "y": 464.02176247404969,
+    "z": 11000,
+    "height": 244.10623523516358,
+    "width": 504.70613501324362,
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "azureMap",
     "query": {
       "queryState": {
-        "Category": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Dim_Facility"
-                    }
-                  },
-                  "Property": "Facility_Name"
-                }
-              },
-              "queryRef": "gold Dim_Facility.Facility_Name",
-              "nativeQueryRef": "Facility_Name",
-              "active": true
-            }
-          ]
-        },
         "Size": {
           "projections": [
             {
@@ -86,22 +67,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Column": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "gold Dim_Facility"
-                        }
-                      },
-                      "Property": "Facility_Longitude"
+                    "SourceRef": {
+                      "Entity": "gold Dim_Facility"
                     }
                   },
-                  "Function": 1
+                  "Property": "Facility_Longitude"
                 }
               },
               "queryRef": "Average(gold Dim_Facility.Facility_Longitude)",
-              "nativeQueryRef": "Average of Facility_Longitude"
+              "nativeQueryRef": "Facility_Longitude1"
             }
           ]
         },
@@ -109,22 +85,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Column": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "gold Dim_Facility"
-                        }
-                      },
-                      "Property": "Facility_Latitude"
+                    "SourceRef": {
+                      "Entity": "gold Dim_Facility"
                     }
                   },
-                  "Function": 1
+                  "Property": "Facility_Latitude"
                 }
               },
               "queryRef": "Average(gold Dim_Facility.Facility_Latitude)",
-              "nativeQueryRef": "Average of Facility_Latitude"
+              "nativeQueryRef": "Facility_Latitude1"
             }
           ]
         }
@@ -165,21 +136,21 @@
             "zoom": {
               "expr": {
                 "Literal": {
-                  "Value": "6.2D"
+                  "Value": "4.36D"
                 }
               }
             },
             "centerLatitude": {
               "expr": {
                 "Literal": {
-                  "Value": "42.6D"
+                  "Value": "42.233912820047436D"
                 }
               }
             },
             "centerLongitude": {
               "expr": {
                 "Literal": {
-                  "Value": "-75.6D"
+                  "Value": "-75.33138368153067D"
                 }
               }
             }

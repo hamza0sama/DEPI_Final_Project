@@ -1,13 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "47b77fdaf070ece7f202",
   "position": {
-    "x": 18,
-    "y": 280,
-    "z": 800,
-    "height": 56,
-    "width": 160,
-    "tabOrder": 800
+    "x": 0,
+    "y": 262.17471859601955,
+    "z": 5000,
+    "height": 101.78547898433699,
+    "width": 167.13580070155345
   },
   "visual": {
     "visualType": "slicer",
@@ -28,8 +27,8 @@
               },
               "queryRef": "gold Dim_Facility.Regional_Office",
               "nativeQueryRef": "Regional_Office",
-              "displayName": "Regional office",
-              "active": true
+              "active": true,
+              "displayName": "Regional office"
             }
           ]
         }
@@ -121,11 +120,12 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true,
     "syncGroup": {
       "groupName": "RegionalOffice",
       "fieldChanges": true,
       "filterChanges": true
-    }
-  }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "ab7a7129725c1184d627"
 }

@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "bdd8a5166c99eef2443a",
   "position": {
-    "x": 1006,
-    "y": 66,
-    "z": 1400,
+    "x": 837.87815878015613,
+    "y": 90.1653661679433,
+    "z": 4000,
     "height": 60,
     "width": 262,
-    "tabOrder": 1400
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "card",
@@ -108,6 +108,13 @@
                       "Value": "'#64748B'"
                     }
                   }
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
                 }
               }
             }

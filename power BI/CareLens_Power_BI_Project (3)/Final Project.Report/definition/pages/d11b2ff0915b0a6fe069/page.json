@@ -4,5 +4,22 @@
   "displayName": "04 Patient Demographics and Payment",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "1212c518d870f7097cf4",
+      "target": "c24d5536c8aa98e35d2b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1212c518d870f7097cf4",
+      "target": "d88a9e6bd5fac5242300",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1212c518d870f7097cf4",
+      "target": "e5eec5de92fb31c64fa7",
+      "type": "NoFilter"
+    }
+  ]
 }

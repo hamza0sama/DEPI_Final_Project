@@ -1,0 +1,65 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmarksMetadata/1.0.0/schema.json",
+  "items": [
+    {
+      "name": "B1_Filters_Open"
+    },
+    {
+      "name": "B1_Filters_Closed"
+    },
+    {
+      "name": "B2_Filters_Open"
+    },
+    {
+      "name": "B2_Filters_Closed"
+    },
+    {
+      "name": "B3_Filters_Open"
+    },
+    {
+      "name": "B3_Filters_Closed"
+    },
+    {
+      "name": "B4_Filters_Open"
+    },
+    {
+      "name": "B4_Filters_Closed"
+    },
+    {
+      "name": "B5_Filters_Open"
+    },
+    {
+      "name": "B5_Filters_Closed"
+    },
+    {
+      "name": "B6_Filters_Open"
+    },
+    {
+      "name": "B6_Filters_Closed"
+    },
+    {
+      "name": "B7_Filters_Open"
+    },
+    {
+      "name": "B7_Filters_Closed"
+    },
+    {
+      "name": "B8_Filters_Open"
+    },
+    {
+      "name": "B8_Filters_Closed"
+    },
+    {
+      "name": "B9_Filters_Open"
+    },
+    {
+      "name": "B9_Filters_Closed"
+    },
+    {
+      "name": "B10_Filters_Open"
+    },
+    {
+      "name": "B10_Filters_Closed"
+    }
+  ]
+}

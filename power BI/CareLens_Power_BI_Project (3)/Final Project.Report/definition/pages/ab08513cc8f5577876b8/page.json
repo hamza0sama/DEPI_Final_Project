@@ -4,5 +4,80 @@
   "displayName": "10 Trends and Forecasting",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "objects": {
+    "displayArea": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Middle'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "border": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          },
+          "width": {
+            "expr": {
+              "Literal": {
+                "Value": "180L"
+              }
+            }
+          },
+          "checkboxAndApplyColor": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "ThemeDataColor": {
+                    "ColorId": 2,
+                    "Percent": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "type": "Tooltip",
+  "visualInteractions": [
+    {
+      "source": "9aa09428a228b8e48153",
+      "target": "5b65167db36aa8424a27",
+      "type": "NoFilter"
+    },
+    {
+      "source": "9aa09428a228b8e48153",
+      "target": "8acc74d4c02237f1f4b7",
+      "type": "NoFilter"
+    },
+    {
+      "source": "9aa09428a228b8e48153",
+      "target": "0b2aa4c61a7c3a00827f",
+      "type": "NoFilter"
+    },
+    {
+      "source": "9aa09428a228b8e48153",
+      "target": "286ea1d2259b7a0a752d",
+      "type": "NoFilter"
+    },
+    {
+      "source": "9aa09428a228b8e48153",
+      "target": "9991b7c470b73ec7ac84",
+      "type": "NoFilter"
+    }
+  ]
 }

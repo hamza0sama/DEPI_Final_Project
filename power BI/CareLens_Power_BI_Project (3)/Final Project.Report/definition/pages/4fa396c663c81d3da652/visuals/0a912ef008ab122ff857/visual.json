@@ -1,13 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "0a912ef008ab122ff857",
   "position": {
-    "x": 18,
-    "y": 280,
-    "z": 800,
-    "height": 56,
-    "width": 160,
-    "tabOrder": 800
+    "x": 1.099577636194454,
+    "y": 250.35679951469322,
+    "z": 3000,
+    "height": 79.5164913436359,
+    "width": 159.43875724819247
   },
   "visual": {
     "visualType": "slicer",
@@ -28,8 +27,8 @@
               },
               "queryRef": "gold Dim_Patient.AgeGroup",
               "nativeQueryRef": "AgeGroup",
-              "displayName": "Age group",
-              "active": true
+              "active": true,
+              "displayName": "Age group"
             }
           ]
         }
@@ -122,5 +121,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "parentGroupName": "005f91e84e3db9ad4181"
 }

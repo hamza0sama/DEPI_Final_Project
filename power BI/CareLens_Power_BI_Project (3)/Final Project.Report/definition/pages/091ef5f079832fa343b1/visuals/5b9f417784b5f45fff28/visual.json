@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "5b9f417784b5f45fff28",
   "position": {
-    "x": 18,
-    "y": 94,
-    "z": 500,
-    "height": 56,
-    "width": 160,
-    "tabOrder": 500
+    "x": 0,
+    "y": 28.715588628674695,
+    "z": 1000,
+    "height": 96.5887981146331,
+    "width": 160.53833488438696,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "slicer",
@@ -120,11 +120,12 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true,
     "syncGroup": {
       "groupName": "Year",
       "fieldChanges": true,
       "filterChanges": true
-    }
-  }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "f4b8f0cb21a6f0b54368"
 }

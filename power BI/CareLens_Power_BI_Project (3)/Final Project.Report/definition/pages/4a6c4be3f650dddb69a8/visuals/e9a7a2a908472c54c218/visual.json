@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e9a7a2a908472c54c218",
   "position": {
-    "x": 196,
-    "y": 404,
-    "z": 1900,
-    "height": 284,
-    "width": 352,
-    "tabOrder": 1900
+    "x": 12.095353998138735,
+    "y": 435.43274393299447,
+    "z": 9000,
+    "height": 279.29271959338536,
+    "width": 407.94330302813376,
+    "tabOrder": 9000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Facility.Facility_Name",
               "nativeQueryRef": "Facility_Name",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Ranked Average LOS"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Ranked Average LOS",
-              "nativeQueryRef": "Ranked Average LOS"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average Cost per Discharge",
               "nativeQueryRef": "Average Cost per Discharge"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Ranked Average LOS"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Ranked Average LOS",
+              "nativeQueryRef": "Ranked Average LOS"
             }
           ]
         }

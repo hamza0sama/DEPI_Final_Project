@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "67fc48dd82a95c61d699",
   "position": {
-    "x": 196,
-    "y": 134,
-    "z": 1500,
-    "height": 236,
-    "width": 352,
-    "tabOrder": 1500
+    "x": 12.095353998138735,
+    "y": 157.23960197580357,
+    "z": 5000,
+    "height": 284.79060777435751,
+    "width": 351.86484358221776,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Operator.Ownership_Type",
               "nativeQueryRef": "Ownership_Type",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Operator Facility Count"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Operator Facility Count",
-              "nativeQueryRef": "Operator Facility Count"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Operator Average Cost per Discharge",
               "nativeQueryRef": "Operator Average Cost per Discharge"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Operator Facility Count"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Operator Facility Count",
+              "nativeQueryRef": "Operator Facility Count"
             }
           ]
         }

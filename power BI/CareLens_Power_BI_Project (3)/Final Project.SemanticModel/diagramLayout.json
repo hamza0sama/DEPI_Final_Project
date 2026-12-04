@@ -81,7 +81,7 @@
           "nodeIndex": "gold Dim_Facility",
           "nodeLineageTag": "78d11f6c-5f72-4201-b218-a90ebf5ff09a",
           "size": {
-            "height": 300,
+            "height": 732.47580964062934,
             "width": 234
           },
           "zIndex": 0
@@ -120,7 +120,7 @@
           "nodeIndex": "gold Dim_Patient",
           "nodeLineageTag": "6bc2ef58-a92b-4c8f-bf2c-4ad6a3899031",
           "size": {
-            "height": 224,
+            "height": 247.37707079138545,
             "width": 234
           },
           "zIndex": 0
@@ -159,7 +159,7 @@
           "nodeIndex": "gold Dim_Severity",
           "nodeLineageTag": "1f25b0e6-5d06-406d-b041-2ac6f2893a38",
           "size": {
-            "height": 176,
+            "height": 262.495161928126,
             "width": 234
           },
           "zIndex": 0

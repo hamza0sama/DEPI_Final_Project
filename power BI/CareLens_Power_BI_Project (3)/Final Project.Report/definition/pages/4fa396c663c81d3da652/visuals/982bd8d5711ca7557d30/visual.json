@@ -1,13 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "982bd8d5711ca7557d30",
   "position": {
-    "x": 18,
-    "y": 218,
-    "z": 700,
-    "height": 56,
-    "width": 160,
-    "tabOrder": 700
+    "x": 0,
+    "y": 132.40733735496664,
+    "z": 2000,
+    "height": 82.167041055090422,
+    "width": 160.53833488438696
   },
   "visual": {
     "visualType": "slicer",
@@ -28,8 +27,8 @@
               },
               "queryRef": "gold Dim_Facility.Facility_County",
               "nativeQueryRef": "Facility_County",
-              "displayName": "County",
-              "active": true
+              "active": true,
+              "displayName": "County"
             }
           ]
         }
@@ -121,11 +120,12 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true,
     "syncGroup": {
       "groupName": "FacilityCounty",
       "fieldChanges": true,
       "filterChanges": true
-    }
-  }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "parentGroupName": "005f91e84e3db9ad4181"
 }

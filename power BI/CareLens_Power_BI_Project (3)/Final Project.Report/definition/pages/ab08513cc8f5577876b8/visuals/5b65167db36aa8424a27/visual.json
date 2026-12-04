@@ -1,58 +1,18 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "5b65167db36aa8424a27",
   "position": {
-    "x": 644,
-    "y": 342,
-    "z": 2000,
-    "height": 252,
-    "width": 352,
-    "tabOrder": 2000
+    "x": 680.63855680435256,
+    "y": 383.75259503185629,
+    "z": 10000,
+    "height": 315.57878158780159,
+    "width": 599.2698117259647,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Rows": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Dim_Diagnosis"
-                    }
-                  },
-                  "Property": "CcsrDiagnosisDescription"
-                }
-              },
-              "queryRef": "gold Dim_Diagnosis.CcsrDiagnosisDescription",
-              "nativeQueryRef": "CcsrDiagnosisDescription",
-              "displayName": "Diagnosis",
-              "active": true
-            }
-          ]
-        },
-        "Values": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Total Discharges"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Total Discharges",
-              "nativeQueryRef": "Total Discharges",
-              "displayName": "Discharges",
-              "active": true
-            }
-          ]
-        },
         "Columns": {
           "projections": [
             {
@@ -71,8 +31,88 @@
               "active": true
             }
           ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Dim_Diagnosis"
+                    }
+                  },
+                  "Property": "CcsrDiagnosisDescription"
+                }
+              },
+              "queryRef": "gold Dim_Diagnosis.CcsrDiagnosisDescription",
+              "nativeQueryRef": "CcsrDiagnosisDescription",
+              "active": true,
+              "displayName": "Diagnosis"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Total Discharges"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Total Discharges",
+              "nativeQueryRef": "Total Discharges",
+              "active": true,
+              "displayName": "Discharges"
+            }
+          ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "gold Dim_Diagnosis"
+                  }
+                },
+                "Property": "CcsrDiagnosisDescription"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
       }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "249.25827520020272D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "gold Dim_Diagnosis.CcsrDiagnosisDescription"
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {}
+        }
+      ]
     },
     "visualContainerObjects": {
       "title": [

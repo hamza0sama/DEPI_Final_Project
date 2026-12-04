@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "f41c1ba4d8d6429ce570",
   "position": {
-    "x": 556,
-    "y": 134,
-    "z": 1700,
-    "height": 236,
+    "x": 372.09535399813865,
+    "y": 156.38060087505167,
+    "z": 7000,
+    "height": 257.03478260869565,
     "width": 352,
-    "tabOrder": 1700
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -32,24 +32,6 @@
             }
           ]
         },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Average LOS"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Average LOS",
-              "nativeQueryRef": "Average LOS"
-            }
-          ]
-        },
         "Tooltips": {
           "projections": [
             {
@@ -65,6 +47,24 @@
               },
               "queryRef": "gold Fact_Discharges.Total Discharges",
               "nativeQueryRef": "Total Discharges"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Average LOS"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Average LOS",
+              "nativeQueryRef": "Average LOS"
             }
           ]
         }

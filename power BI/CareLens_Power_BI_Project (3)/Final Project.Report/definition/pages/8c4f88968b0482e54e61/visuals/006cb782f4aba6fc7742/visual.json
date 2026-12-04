@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "006cb782f4aba6fc7742",
   "position": {
-    "x": 196,
-    "y": 378,
-    "z": 1900,
-    "height": 246,
-    "width": 352,
-    "tabOrder": 1900
+    "x": 12.095353998138735,
+    "y": 422.23781229866131,
+    "z": 9000,
+    "height": 268.29694323144105,
+    "width": 406.8437253919393,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Facility.Facility_Name",
               "nativeQueryRef": "Facility_Name",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Neonatal Discharges"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Neonatal Discharges",
-              "nativeQueryRef": "Neonatal Discharges"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Neonatal Average LOS",
               "nativeQueryRef": "Neonatal Average LOS"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Neonatal Discharges"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Neonatal Discharges",
+              "nativeQueryRef": "Neonatal Discharges"
             }
           ]
         }

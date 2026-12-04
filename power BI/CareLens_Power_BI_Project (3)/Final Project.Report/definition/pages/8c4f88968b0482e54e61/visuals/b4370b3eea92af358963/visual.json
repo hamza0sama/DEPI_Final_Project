@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "b4370b3eea92af358963",
   "position": {
-    "x": 196,
-    "y": 134,
-    "z": 1600,
-    "height": 236,
+    "x": 12.095353998138735,
+    "y": 156.38060087505167,
+    "z": 6000,
+    "height": 257.03478260869565,
     "width": 352,
-    "tabOrder": 1600
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "lineClusteredColumnComboChart",
@@ -29,6 +29,24 @@
               "queryRef": "gold Dim_Year.Year",
               "nativeQueryRef": "Year",
               "active": true
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Neonatal Mortality Share"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Neonatal Mortality Share",
+              "nativeQueryRef": "Neonatal Mortality Share"
             }
           ]
         },
@@ -65,24 +83,6 @@
               },
               "queryRef": "gold Fact_Discharges.Neonatal Share",
               "nativeQueryRef": "Neonatal Share"
-            }
-          ]
-        },
-        "Tooltips": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Neonatal Mortality Share"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Neonatal Mortality Share",
-              "nativeQueryRef": "Neonatal Mortality Share"
             }
           ]
         }

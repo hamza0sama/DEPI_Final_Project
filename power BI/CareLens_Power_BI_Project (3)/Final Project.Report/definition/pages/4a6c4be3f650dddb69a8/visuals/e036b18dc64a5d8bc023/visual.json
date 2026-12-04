@@ -1,13 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "e036b18dc64a5d8bc023",
   "position": {
-    "x": 18,
-    "y": 280,
-    "z": 800,
-    "height": 56,
-    "width": 160,
-    "tabOrder": 800
+    "x": 0,
+    "y": 235.03244788193928,
+    "z": 3000,
+    "height": 93.74126534019544,
+    "width": 159.43875724819247
   },
   "visual": {
     "visualType": "slicer",
@@ -28,8 +27,8 @@
               },
               "queryRef": "gold Dim_Admission.TypeOfAdmission",
               "nativeQueryRef": "TypeOfAdmission",
-              "displayName": "Admission type",
-              "active": true
+              "active": true,
+              "displayName": "Admission type"
             }
           ]
         }
@@ -122,5 +121,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "parentGroupName": "eed4c2ff0137e8896789"
 }

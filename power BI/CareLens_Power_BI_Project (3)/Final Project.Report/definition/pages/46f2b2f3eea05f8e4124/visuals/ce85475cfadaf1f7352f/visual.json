@@ -1,13 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ce85475cfadaf1f7352f",
   "position": {
-    "x": 18,
-    "y": 280,
-    "z": 800,
-    "height": 56,
-    "width": 160,
-    "tabOrder": 800
+    "x": 1.7969504053573937,
+    "y": 223.02351815054598,
+    "z": 3000,
+    "height": 96.9535739820333,
+    "width": 158.74138447902948
   },
   "visual": {
     "visualType": "slicer",
@@ -28,8 +27,8 @@
               },
               "queryRef": "gold Dim_Payment.PaymentTypology1",
               "nativeQueryRef": "PaymentTypology1",
-              "displayName": "Payment type",
-              "active": true
+              "active": true,
+              "displayName": "Payment type"
             }
           ]
         }
@@ -122,5 +121,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "parentGroupName": "d54adf0b2dbfcab6f21e"
 }

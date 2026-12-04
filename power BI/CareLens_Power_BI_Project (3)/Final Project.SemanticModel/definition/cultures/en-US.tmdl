@@ -1,2 +1,721 @@
 cultureInfo en-US
 
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "gold_dim_facility.regional_office": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Facility",
+			          "ConceptualProperty": "Regional_Office"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Regional office": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_facility.facility_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Facility",
+			          "ConceptualProperty": "Facility_Type"
+			        }
+			      },
+			      "State": "Generated"
+			    },
+			    "gold_dim_facility.facility_county": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Facility",
+			          "ConceptualProperty": "Facility_County"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "County": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_facility.facility_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Facility",
+			          "ConceptualProperty": "Facility_Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Facility": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_year.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Year",
+			          "ConceptualProperty": "Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Year": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.total_discharges": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Total Discharges"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Discharges": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.total_charges": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Total Charges"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Charges ($)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.total_costs": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Total Costs"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Costs ($)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.average_cost_per_discharge": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Average Cost per Discharge"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Avg cost ($)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Avg cost": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.average_los": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Average LOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Avg LOS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Average LOS (days)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.emergency_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Emergency Share"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Emergency %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.procedure_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Procedure Share"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Procedure %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.neonatal_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Neonatal Share"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Neonatal %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.costtocharge_ratio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Cost-to-Charge Ratio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cost/charge": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.average_total_cost": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Average Total Cost"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Avg cost per discharge ($ thousands)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.average_total_charge": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Average Total Charge"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Avg charge per discharge ($ thousands)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.mortality_share": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Mortality Share"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Expired %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.operator_facility_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Operator Facility Count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Facilities": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.operator_discharges": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Operator Discharges"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Discharges": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.operator_average_cost_per_discharge": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Operator Average Cost per Discharge"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Avg cost ($)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Avg cost": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.operator_average_los": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Operator Average LOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Avg LOS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.discharges_previous_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Discharges Previous Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Prior year": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.discharges_current_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Discharges Current Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Latest year": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_fact_discharges.discharges_yoy_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Fact_Discharges",
+			          "ConceptualProperty": "Discharges YoY %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Change %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_payment.paymenttypology1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Payment",
+			          "ConceptualProperty": "PaymentTypology1"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Payer": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Payment type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_admission.typeofadmission": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Admission",
+			          "ConceptualProperty": "TypeOfAdmission"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Admission type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_patient.agegroup": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Patient",
+			          "ConceptualProperty": "AgeGroup"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Age group": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_medicalsurgical.aprmedicalsurgicaldescription": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_MedicalSurgical",
+			          "ConceptualProperty": "AprMedicalSurgicalDescription"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Medical / surgical": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_operator.ownership_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Operator",
+			          "ConceptualProperty": "Ownership_Type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Ownership type": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Ownership": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_operator.operator_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Operator",
+			          "ConceptualProperty": "Operator_Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Operator": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_severity.aprseverityofillnessdescription": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Severity",
+			          "ConceptualProperty": "AprSeverityOfIllnessDescription"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Severity of illness": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "gold_dim_diagnosis.ccsrdiagnosisdescription": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "gold Dim_Diagnosis",
+			          "ConceptualProperty": "CcsrDiagnosisDescription"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Diagnosis": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

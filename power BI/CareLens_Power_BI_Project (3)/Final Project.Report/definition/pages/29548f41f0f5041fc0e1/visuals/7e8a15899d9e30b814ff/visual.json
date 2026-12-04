@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "7e8a15899d9e30b814ff",
   "position": {
-    "x": 18,
-    "y": 280,
-    "z": 800,
-    "height": 56,
-    "width": 160,
-    "tabOrder": 800
+    "x": 2.1991552723889072,
+    "y": 237.90348498151002,
+    "z": 7000,
+    "height": 91.969805876819066,
+    "width": 159.43875724819245,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "slicer",
@@ -28,8 +28,8 @@
               },
               "queryRef": "gold Dim_MedicalSurgical.AprMedicalSurgicalDescription",
               "nativeQueryRef": "AprMedicalSurgicalDescription",
-              "displayName": "Medical / surgical",
-              "active": true
+              "active": true,
+              "displayName": "Medical / surgical"
             }
           ]
         }
@@ -122,5 +122,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "parentGroupName": "4874688c748b4ad5e7d7"
 }

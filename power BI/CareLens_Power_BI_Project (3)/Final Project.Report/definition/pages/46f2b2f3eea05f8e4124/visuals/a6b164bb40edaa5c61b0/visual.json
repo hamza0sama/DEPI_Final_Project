@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "a6b164bb40edaa5c61b0",
   "position": {
-    "x": 556,
-    "y": 134,
-    "z": 1600,
-    "height": 262,
-    "width": 352,
-    "tabOrder": 1600
+    "x": 377.15512921468968,
+    "y": 158.339179611998,
+    "z": 7000,
+    "height": 251.80327868852459,
+    "width": 356.26315412699552,
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Facility.Facility_Name",
               "nativeQueryRef": "Facility_Name",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Charge-Cost Difference"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Charge-Cost Difference",
-              "nativeQueryRef": "Charge-Cost Difference"
             }
           ]
         },
@@ -93,6 +75,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average Cost per Discharge",
               "nativeQueryRef": "Average Cost per Discharge"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Charge-Cost Difference"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Charge-Cost Difference",
+              "nativeQueryRef": "Charge-Cost Difference"
             }
           ]
         }
@@ -240,7 +240,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Top 10 facilities by charge\u2013cost difference ($ bn)'"
+                  "Value": "'Top 10 facilities by charge–cost difference ($ bn)'"
                 }
               }
             },

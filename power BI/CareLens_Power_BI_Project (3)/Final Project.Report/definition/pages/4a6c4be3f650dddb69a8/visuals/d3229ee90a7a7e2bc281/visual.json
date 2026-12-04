@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "d3229ee90a7a7e2bc281",
   "position": {
-    "x": 556,
-    "y": 404,
-    "z": 2000,
-    "height": 284,
-    "width": 352,
-    "tabOrder": 2000
+    "x": 427.73570047963346,
+    "y": 435.43274393299447,
+    "z": 10000,
+    "height": 279.29271959338536,
+    "width": 448.62767556732769,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "scatterChart",
@@ -32,6 +32,24 @@
             }
           ]
         },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Total Discharges"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Total Discharges",
+              "nativeQueryRef": "Total Discharges"
+            }
+          ]
+        },
         "X": {
           "projections": [
             {
@@ -47,6 +65,7 @@
               },
               "queryRef": "gold Fact_Discharges.Average LOS",
               "nativeQueryRef": "Average LOS",
+              "active": true,
               "displayName": "Average LOS (days)"
             }
           ]
@@ -67,24 +86,6 @@
               "queryRef": "gold Fact_Discharges.Average Total Cost",
               "nativeQueryRef": "Average Total Cost",
               "displayName": "Avg cost per discharge ($ thousands)"
-            }
-          ]
-        },
-        "Size": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Total Discharges"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Total Discharges",
-              "nativeQueryRef": "Total Discharges"
             }
           ]
         }

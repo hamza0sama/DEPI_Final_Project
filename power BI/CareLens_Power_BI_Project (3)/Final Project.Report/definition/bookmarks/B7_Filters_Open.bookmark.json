@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "B7_Filters_Open",
+  "name": "B7_Filters_Open",
+  "options": {
+    "suppressActiveSection": true,
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "091ef5f079832fa343b1",
+    "sections": {
+      "091ef5f079832fa343b1": {
+        "visualContainers": {
+          "btn_B7_ShowFilters": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "lnk_btn_B7_ShowFilters": {
+            "singleVisual": {
+              "visualType": "actionButton",
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          }
+        },
+        "visualContainerGroups": {
+          "db354e464e4e80e3a2f8": {
+            "isHidden": false
+          }
+        }
+      }
+    }
+  }
+}

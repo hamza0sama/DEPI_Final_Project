@@ -4,5 +4,22 @@
   "displayName": "01 Executive Overview",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "01dd3fa2890851fde20c",
+      "target": "f91ddeeff463e6819fdf",
+      "type": "NoFilter"
+    },
+    {
+      "source": "01dd3fa2890851fde20c",
+      "target": "3cdb74192c8f5d0535dc",
+      "type": "NoFilter"
+    },
+    {
+      "source": "01dd3fa2890851fde20c",
+      "target": "fbad97f989c5ff75d89d",
+      "type": "NoFilter"
+    }
+  ]
 }

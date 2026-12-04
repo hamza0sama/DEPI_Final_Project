@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "8a0984b03e2eb87517f9",
   "position": {
-    "x": 556,
-    "y": 134,
-    "z": 1600,
-    "height": 236,
-    "width": 352,
-    "tabOrder": 1600
+    "x": 368.35850812513422,
+    "y": 157.23960197580357,
+    "z": 6000,
+    "height": 284.79060777435751,
+    "width": 351.86484358221776,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Operator.Operator_Name",
               "nativeQueryRef": "Operator_Name",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Operator Facility Count"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Operator Facility Count",
-              "nativeQueryRef": "Operator Facility Count"
             }
           ]
         },
@@ -93,6 +75,24 @@
               },
               "queryRef": "gold Fact_Discharges.Operator Average LOS",
               "nativeQueryRef": "Operator Average LOS"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Operator Facility Count"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Operator Facility Count",
+              "nativeQueryRef": "Operator Facility Count"
             }
           ]
         }

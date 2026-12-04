@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "83859141fc3d88bc70e4",
   "position": {
-    "x": 196,
-    "y": 378,
-    "z": 1800,
-    "height": 248,
-    "width": 532,
-    "tabOrder": 1800
+    "x": 12.095353998138735,
+    "y": 448.62767556732769,
+    "z": 8000,
+    "height": 256.20158923330234,
+    "width": 658.647004080464,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "tableEx",
@@ -28,8 +28,8 @@
               },
               "queryRef": "gold Dim_Operator.Operator_Name",
               "nativeQueryRef": "Operator_Name",
-              "displayName": "Operator",
-              "active": true
+              "active": true,
+              "displayName": "Operator"
             },
             {
               "field": {
@@ -44,8 +44,8 @@
               },
               "queryRef": "gold Fact_Discharges.Operator Facility Count",
               "nativeQueryRef": "Operator Facility Count",
-              "displayName": "Facilities",
-              "active": true
+              "active": true,
+              "displayName": "Facilities"
             },
             {
               "field": {
@@ -60,8 +60,8 @@
               },
               "queryRef": "gold Fact_Discharges.Operator Discharges",
               "nativeQueryRef": "Operator Discharges",
-              "displayName": "Discharges",
-              "active": true
+              "active": true,
+              "displayName": "Discharges"
             },
             {
               "field": {
@@ -76,8 +76,8 @@
               },
               "queryRef": "gold Fact_Discharges.Operator Average Cost per Discharge",
               "nativeQueryRef": "Operator Average Cost per Discharge",
-              "displayName": "Avg cost ($)",
-              "active": true
+              "active": true,
+              "displayName": "Avg cost ($)"
             },
             {
               "field": {
@@ -92,8 +92,8 @@
               },
               "queryRef": "gold Fact_Discharges.Operator Average LOS",
               "nativeQueryRef": "Operator Average LOS",
-              "displayName": "Avg LOS",
-              "active": true
+              "active": true,
+              "displayName": "Avg LOS"
             }
           ]
         }

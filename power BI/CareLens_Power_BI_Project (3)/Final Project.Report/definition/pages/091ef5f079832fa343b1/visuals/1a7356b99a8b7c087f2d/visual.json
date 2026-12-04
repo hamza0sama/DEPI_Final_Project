@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "1a7356b99a8b7c087f2d",
   "position": {
-    "x": 556,
-    "y": 440,
-    "z": 2300,
-    "height": 248,
-    "width": 352,
-    "tabOrder": 2300
+    "x": 372.756818669912,
+    "y": 464.02176247404969,
+    "z": 13000,
+    "height": 248.50454577994131,
+    "width": 383.75259503185629,
+    "tabOrder": 13000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -29,24 +29,6 @@
               "queryRef": "gold Dim_Facility.Facility_Name",
               "nativeQueryRef": "Facility_Name",
               "active": true
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "gold Fact_Discharges"
-                    }
-                  },
-                  "Property": "Total Charges"
-                }
-              },
-              "queryRef": "gold Fact_Discharges.Total Charges",
-              "nativeQueryRef": "Total Charges"
             }
           ]
         },
@@ -79,6 +61,24 @@
               },
               "queryRef": "gold Fact_Discharges.Average Cost per Discharge",
               "nativeQueryRef": "Average Cost per Discharge"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "gold Fact_Discharges"
+                    }
+                  },
+                  "Property": "Total Charges"
+                }
+              },
+              "queryRef": "gold Fact_Discharges.Total Charges",
+              "nativeQueryRef": "Total Charges"
             }
           ]
         }

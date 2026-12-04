@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "80cd8ce48afe7c32b5bc",
   "position": {
-    "x": 18,
-    "y": 280,
-    "z": 800,
-    "height": 56,
-    "width": 160,
-    "tabOrder": 800
+    "x": 2.1991552723889076,
+    "y": 198.24869918921681,
+    "z": 3000,
+    "height": 86.5419085851407,
+    "width": 159.43875724819245,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "slicer",
@@ -28,8 +28,8 @@
               },
               "queryRef": "gold Dim_Operator.Ownership_Type",
               "nativeQueryRef": "Ownership_Type",
-              "displayName": "Ownership type",
-              "active": true
+              "active": true,
+              "displayName": "Ownership type"
             }
           ]
         }
@@ -122,5 +122,6 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  }
+  },
+  "parentGroupName": "d22accd9ea5df587c383"
 }

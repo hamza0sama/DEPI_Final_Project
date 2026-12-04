@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "111798309c8f909bb1ca",
   "position": {
     "x": 12,
-    "y": 6,
-    "z": 200,
-    "height": 54,
+    "y": 4,
+    "z": 0,
+    "height": 32,
     "width": 1256,
-    "tabOrder": 200
+    "tabOrder": 0
   },
   "visual": {
     "visualType": "textbox",
@@ -29,11 +29,16 @@
                       "color": "#FFFFFF",
                       "fontFamily": "Segoe UI Semibold"
                     }
-                  }
-                ]
-              },
-              {
-                "textRuns": [
+                  },
+                  {
+                    "value": "     ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "fontWeight": "normal",
+                      "color": "#BFE3EA",
+                      "fontFamily": "Segoe UI"
+                    }
+                  },
                   {
                     "value": "Which admission pathways and groups drive length of stay and bed-day pressure?",
                     "textStyle": {

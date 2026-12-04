@@ -4,5 +4,22 @@
   "displayName": "03 Length of Stay and Admission",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "pageBinding": {
+    "name": "fd91ab8318227ff9888c",
+    "type": "Default",
+    "parameters": []
+  },
+  "visualInteractions": [
+    {
+      "source": "a0aa8c6fdefe7099213e",
+      "target": "098b7e5c0c2f42e5098e",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e036b18dc64a5d8bc023",
+      "target": "9a942d7abf7f0cba79c9",
+      "type": "NoFilter"
+    }
+  ]
 }

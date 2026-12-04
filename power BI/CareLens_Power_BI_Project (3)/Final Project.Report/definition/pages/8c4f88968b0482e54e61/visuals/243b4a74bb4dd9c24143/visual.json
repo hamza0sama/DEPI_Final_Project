@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "243b4a74bb4dd9c24143",
   "position": {
-    "x": 916,
-    "y": 134,
-    "z": 1800,
-    "height": 236,
-    "width": 352,
-    "tabOrder": 1800
+    "x": 732.31870570549074,
+    "y": 156.14002433960914,
+    "z": 8000,
+    "height": 257.30116686949674,
+    "width": 362.86061994416207,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "clusteredColumnChart",

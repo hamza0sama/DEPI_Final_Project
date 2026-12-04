@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "23a3b002e20695cde25d",
   "position": {
-    "x": 466,
-    "y": 66,
-    "z": 1200,
-    "height": 60,
-    "width": 262,
-    "tabOrder": 1200
+    "x": 192.42608633402534,
+    "y": 79.169589805999,
+    "z": 2000,
+    "height": 60.476769990693683,
+    "width": 151.74171379483141,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "card",
