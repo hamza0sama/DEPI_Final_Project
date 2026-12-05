@@ -108,7 +108,8 @@ covers **2018-2021**.
 **Known gap:** the warehouse already contains `gold.Fact_CostTransparency` and
 the `BirthWeight` column, but the Power BI model does not import the
 transparency table and removes `BirthWeight` in the `Fact_Discharges` query.
-Dashboards 8 and 9 say so on the page. Adding them is the first next step.
+No dashboard page covers price benchmarks or birth weight, so the dashboards do
+not answer those questions. Adding them is the first next step.
 
 ### 5. Caching the Power BI data
 
@@ -126,8 +127,10 @@ power BI/CareLens_Power_BI_Project (3)/Final Project.SemanticModel/.pbi/
 ### 6. The dashboards
 
 The final Power BI project contains ten connected pages, all in the same
-unified style (teal volume, navy costs, slate charges, amber length of stay,
-violet neonatal):
+unified style (title bar with the decision question, a row of page buttons, KPI
+cards, charts, and a filter panel on the right; teal for volume, navy for costs,
+pale slate for charges, amber for length of stay). The Year and County filters
+are synced across all ten pages, and each page adds one filter of its own:
 
 1. Executive Overview
 2. Cost and Charges
@@ -139,6 +142,10 @@ violet neonatal):
 8. Ownership and Operators
 9. Neonatal Care
 10. Trends and Forecasting
+
+Screenshots of all ten pages are in
+[`screenshots for the actual power bi dashboards`](./screenshots%20for%20the%20actual%20power%20bi%20dashboards)
+and on slides 11-20 of the storytelling deck.
 
 Open the main project file in Power BI Desktop:
 
@@ -187,11 +194,13 @@ project.
 ```text
 .
 |-- Documentation/                  # SPARCS and CCSR reference files, data source lists
-|-- Plan & presentation/            # Data story, dashboard build guide, storytelling deck and script
+|-- Plan & presentation/
+|   |-- new/                        # Final storytelling decks and scripts (English and Arabic)
+|   `-- old/                        # Earlier data story and dashboard build guide
 |-- Python/                         # Cleaning, feature engineering, length-of-stay model
 |-- power BI/
-|   |-- CareLens_Power_BI_Project (3)/   # Main Power BI project (ten pages)
-|   `-- Power pi/                        # Early alternate copy, superseded (first page only)
+|   `-- CareLens_Power_BI_Project (3)/   # Main Power BI project (ten pages)
+|-- screenshots for the actual power bi dashboards/   # One screenshot per dashboard page
 |-- sql pipelines/
 |   |-- original/                   # Version 1: full reload
 |   |-- incremental_fixed/          # Version 2: incremental, run by hand
@@ -213,10 +222,15 @@ or extend the warehouse, follow the SQL run order linked above.
 
 ## Documentation
 
-- [Data story and 25-minute storytelling plan](./Plan%20%26%20presentation/CareLens_Data_Story_and_Presentation.md)
-- [Storytelling script (speaker by speaker)](./Plan%20%26%20presentation/CareLens_Storytelling_Script.md)
-- Storytelling slides: `Plan & presentation/CareLens_Storytelling.pptx`
-- [Dashboard build guide](./Plan%20%26%20presentation/CareLens_Power_BI_Dashboard_Build_Guide.md)
+The final presentation material is in [`Plan & presentation/new`](./Plan%20%26%20presentation/new).
+It is built on the ten dashboard pages: every dashboard number in it is read
+from the Power BI report.
+
+- Storytelling deck, 23 slides (English): [CareLens Storytelling Deck (English) (1).pptx](./Plan%20%26%20presentation/new/CareLens%20Storytelling%20Deck%20%28English%29%20%281%29.pptx)
+- Storytelling script, 25 minutes, speaker by speaker (English): [docx](./Plan%20%26%20presentation/new/CareLens%20Storytelling%20Script%20%28English%29.docx) | [pdf](./Plan%20%26%20presentation/new/CareLens%20Storytelling%20Script%20%28English%29.pdf)
+- Arabic deck: `CareLens عرض الحكاية (عربي) (1).pptx` (editable) and `CareLens عرض الحكاية (عربي).pptx` (image-only)
+- Arabic script: `CareLens سكريبت الحكاية (عربي).docx` and `.pdf`
+- Earlier material: [data story](./Plan%20%26%20presentation/old/CareLens_Data_Story_and_Presentation.md) and [dashboard build guide](./Plan%20%26%20presentation/old/CareLens_Power_BI_Dashboard_Build_Guide.md) in `Plan & presentation/old`
 - [SQL pipelines](./sql%20pipelines/README.md)
 - [Documentation and reference files](./Documentation)
 

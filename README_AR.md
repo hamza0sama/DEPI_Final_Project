@@ -99,7 +99,7 @@ EXEC etl.usp_run_pipeline @source_file = N'new_file.csv';
 
 **فجوة معروفة:** الـ warehouse فيه فعلًا `gold.Fact_CostTransparency` وعمود
 `BirthWeight`، بس موديل Power BI مش بيستورد جدول الشفافية، وبيشيل `BirthWeight`
-في query بتاع `Fact_Discharges`. اللوحتين 8 و9 بيقولوا كده على الصفحة نفسها.
+في query بتاع `Fact_Discharges`. مفيش صفحة بتغطي مقارنة الأسعار أو وزن الولادة، فاللوحات مش بتجاوب على الأسئلة دي.
 إضافتهم هي أول خطوة جاية.
 
 ### 5. تخزين (cache) بيانات Power BI
@@ -117,8 +117,10 @@ power BI/CareLens_Power_BI_Project (3)/Final Project.SemanticModel/.pbi/
 
 ### 6. اللوحات
 
-مشروع Power BI النهائي فيه عشر صفحات مترابطة، كلها بستايل موحد (تيل للحجم، كحلي
-للتكاليف، رمادي للرسوم، عنبري لمدة الإقامة، بنفسجي لحديثي الولادة):
+مشروع Power BI النهائي فيه عشر صفحات مترابطة، كلها بستايل موحد (شريط عنوان فيه
+سؤال القرار، وصف أزرار للصفحات، وكروت KPI، ورسومات، وبانل فلاتر على الجنب؛ التيل
+للحجم، والكحلي للتكاليف، والرمادي المزرق للرسوم، والعنبري لمدة الإقامة). فلاتر
+السنة والـ County متزامنة بين الصفحات العشرة، وكل صفحة بتزود فلتر واحد خاص بيها:
 
 1. Executive Overview (نظرة تنفيذية عامة)
 2. Cost and Charges (التكلفة والرسوم)
@@ -130,6 +132,10 @@ power BI/CareLens_Power_BI_Project (3)/Final Project.SemanticModel/.pbi/
 8. Ownership and Operators (الملكية والمشغّلين)
 9. Neonatal Care (رعاية حديثي الولادة)
 10. Trends and Forecasting (الاتجاهات والتوقعات)
+
+سكرين شوت للصفحات العشرة في
+[`screenshots for the actual power bi dashboards`](./screenshots%20for%20the%20actual%20power%20bi%20dashboards)
+وفي سلايدات 11 لـ 20 من عرض الحكاية.
 
 افتح ملف المشروع الرئيسي في Power BI Desktop:
 
@@ -175,11 +181,13 @@ power BI/CareLens_Power_BI_Project (3)/Final Project.SemanticModel/.pbi/
 ```text
 .
 |-- Documentation/                  # ملفات SPARCS وCCSR المرجعية وقوايم مصادر البيانات
-|-- Plan & presentation/            # الحكاية، دليل بناء اللوحات، سلايدات وسكريبت العرض
+|-- Plan & presentation/
+|   |-- new/                        # عروض وسكريبتات الحكاية النهائية (إنجليزي وعربي)
+|   `-- old/                        # الحكاية القديمة ودليل بناء اللوحات
 |-- Python/                         # التنضيف، هندسة الـ features، موديل مدة الإقامة
 |-- power BI/
-|   |-- CareLens_Power_BI_Project (3)/   # مشروع Power BI الرئيسي (عشر صفحات)
-|   `-- Power pi/                        # نسخة بديلة قديمة، اتجاوزتها (الصفحة الأولى بس)
+|   `-- CareLens_Power_BI_Project (3)/   # مشروع Power BI الرئيسي (عشر صفحات)
+|-- screenshots for the actual power bi dashboards/   # سكرين شوت لكل صفحة لوحة
 |-- sql pipelines/
 |   |-- original/                   # النسخة 1: تحميل كامل
 |   |-- incremental_fixed/          # النسخة 2: تدريجية، بتتشغل بإيد
@@ -201,10 +209,14 @@ power BI/CareLens_Power_BI_Project (3)/Final Project.SemanticModel/.pbi/
 
 ## التوثيق
 
-- [الحكاية وخطة العرض (25 دقيقة)](./Plan%20%26%20presentation/CareLens_Data_Story_and_Presentation_AR.md)
-- [سكريبت العرض، متحدث بمتحدث](./Plan%20%26%20presentation/CareLens_Storytelling_Script_AR.md)
-- سلايدات العرض: `Plan & presentation/CareLens_Storytelling_AR.pptx`
-- [دليل بناء اللوحات](./Plan%20%26%20presentation/CareLens_Power_BI_Dashboard_Build_Guide_AR.md)
+مواد العرض النهائية في [`Plan & presentation/new`](./Plan%20%26%20presentation/new). وهي مبنية على
+صفحات اللوحات العشرة: كل رقم لوحات فيها مقروء من تقرير Power BI.
+
+- عرض الحكاية، 23 سلايد (عربي، قابل للتعديل): [CareLens عرض الحكاية (عربي) (1).pptx](./Plan%20%26%20presentation/new/CareLens%20%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%28%D8%B9%D8%B1%D8%A8%D9%8A%29%20%281%29.pptx)
+- عرض الحكاية (عربي، صور فقط): `CareLens عرض الحكاية (عربي).pptx`
+- سكريبت العرض (25 دقيقة، متحدث بمتحدث، عربي): [docx](./Plan%20%26%20presentation/new/CareLens%20%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%28%D8%B9%D8%B1%D8%A8%D9%8A%29.docx) | [pdf](./Plan%20%26%20presentation/new/CareLens%20%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%28%D8%B9%D8%B1%D8%A8%D9%8A%29.pdf)
+- النسخة الإنجليزي: [العرض](./Plan%20%26%20presentation/new/CareLens%20Storytelling%20Deck%20%28English%29%20%281%29.pptx) و[السكريبت](./Plan%20%26%20presentation/new/CareLens%20Storytelling%20Script%20%28English%29.docx)
+- مواد أقدم: [الحكاية](./Plan%20%26%20presentation/old/CareLens_Data_Story_and_Presentation_AR.md) و[دليل بناء اللوحات](./Plan%20%26%20presentation/old/CareLens_Power_BI_Dashboard_Build_Guide_AR.md) في `Plan & presentation/old`
 - [الـ SQL pipelines](./sql%20pipelines/README_AR.md)
 - [التوثيق والملفات المرجعية](./Documentation)
 

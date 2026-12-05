@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CareLens Infographic</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.st{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0E7490;margin:0 0 6px}
+.sh{font-size:30px;font-weight:800;margin:0 0 18px;color:#1E3A5F;letter-spacing:-.01em}
+.card{background:#fff;border:1px solid #DDE5EC;border-radius:14px;padding:22px}
+.big{font-size:44px;font-weight:800;line-height:1;letter-spacing:-.02em}
+.lab{font-size:14px;line-height:1.45;color:#334155;margin:8px 0 0}
+.tk{height:12px;border-radius:6px;background:#E2E8F0;overflow:hidden}
+.tk i{display:block;height:100%;border-radius:6px}
+.row{display:flex;align-items:center;gap:10px;font-size:12.5px;color:#334155;margin-top:8px}
+.row b{width:92px;font-weight:600;flex:none}
+.row .tk{flex:1}
+.row em{font-style:normal;font-weight:700;width:64px;text-align:right;flex:none;color:#0F172A}
+.node{padding:20px 26px 20px 20px;color:#fff;clip-path:polygon(0 0,90% 0,100% 50%,90% 100%,0 100%)}
+.node b{display:block;font-size:19px;font-weight:700}
+.node span{display:block;font-size:12px;margin-top:4px;opacity:.95}
+.pg{background:#fff;border:1px solid #DDE5EC;border-radius:10px;padding:12px 14px;font-size:13.5px;font-weight:600;color:#1E3A5F;display:flex;gap:10px;align-items:center}
+.pg i{font-style:normal;flex:none;width:26px;height:26px;border-radius:13px;background:#0E7490;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+.tm b{display:block;font-size:16px;color:#1E3A5F}
+.tm span{display:block;font-size:12.5px;color:#334155;margin-top:6px;line-height:1.4}
+@media(max-width:1000px){[style*="grid-template-columns"]{grid-template-columns:repeat(2,1fr)!important}}
+@media(max-width:640px){[style*="grid-template-columns"]{grid-template-columns:1fr!important}h1{font-size:64px!important}.node{margin-left:0!important}}
+</style>
+</helmet>
+<div style="width:100%;min-height:100vh;box-sizing:border-box;background:#F1F5F9;font-family:Inter,system-ui,sans-serif;color:#0F172A;display:flex;flex-direction:column">
+
+<div style="background:#1E3A5F;color:#fff;padding:56px clamp(20px,4.6vw,72px) 48px;position:relative;overflow:hidden">
+<svg width="1088" height="60" viewBox="0 0 1088 60" aria-hidden="true" style="position:absolute;right:0;bottom:14px;opacity:.28"><polyline points="560,32 640,32 668,6 700,54 732,20 756,32 1088,32" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linejoin="round"></polyline></svg>
+<div style="font-size:13px;font-weight:700;letter-spacing:.16em;color:#9FD8EA">TEAM SKILLS DYNAMIX · DEPI ALX5_DAT3_S3</div>
+<h1 style="margin:14px 0 10px;font-size:104px;font-weight:800;letter-spacing:-.03em;line-height:1">CareLens</h1>
+<p style="margin:0;font-size:26px;line-height:1.35;max-width:760px;color:#E2E8F0">From 8.8 million hospital discharge records to decisions a manager can act on.</p>
+<p style="margin:18px 0 0;font-size:15px;color:#9FD8EA">New York State SPARCS inpatient discharges, 2018–2021 · SQL Server warehouse · Power BI · Python</p>
+</div>
+
+<div style="padding:40px clamp(20px,4.6vw,72px) 0;display:flex;flex-direction:column;gap:40px;flex:1">
+
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:14px">
+<div class="card"><div class="big" style="color:#0E7490">8.81M</div><p class="lab">discharges after cleaning</p></div>
+<div class="card"><div class="big" style="color:#1E3A5F">$168bn</div><p class="lab">total costs, against $555.5bn charges</p></div>
+<div class="card"><div class="big" style="color:#1E3A5F">$19,059</div><p class="lab">average cost per discharge</p></div>
+<div class="card"><div class="big" style="color:#B45309">5.6</div><p class="lab">days average length of stay</p></div>
+<div class="card"><div class="big" style="color:#0E7490">205</div><p class="lab">facilities with discharges</p></div>
+</div>
+
+<div>
+<p class="st">How it was built</p>
+<h2 class="sh">One pipeline, five owners</h2>
+<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:0">
+<div class="node" style="background:#64748B"><b>Source</b><span>SPARCS CSV, 4 yearly files · Rashed</span></div>
+<div class="node" style="background:#475569;margin-left:-12px"><b>Staging</b><span>raw text, one file at a time · Seif</span></div>
+<div class="node" style="background:#1E3A5F;margin-left:-12px"><b>Bronze</b><span>permanent raw history · Hamza + Rashed</span></div>
+<div class="node" style="background:#0F766E;margin-left:-12px"><b>Silver</b><span>typed, cleaned, flagged · Abd El Qader</span></div>
+<div class="node" style="background:#0E7490;margin-left:-12px"><b>Gold</b><span>star schema · Taqey</span></div>
+<div class="node" style="background:#B45309;margin-left:-12px"><b>Power BI</b><span>10 pages · all five</span></div>
+</div>
+<div style="display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:14px;margin-top:16px">
+<div class="card">
+<div style="font-size:13px;font-weight:700;color:#334155">DATA FUNNEL</div>
+<div class="row"><b>Raw</b><div class="tk"><i style="width:100%;background:#9FB3C8"></i></div><em style="width:84px">8,879,937</em></div>
+<div class="row"><b>Cleaned</b><div class="tk"><i style="width:99.3%;background:#0E7490"></i></div><em style="width:84px">8,813,747</em></div>
+<p class="lab">33 columns became 38 after Python cleaning and feature work.</p>
+</div>
+<div class="card">
+<div class="big" style="font-size:34px;color:#0E7490">2 + 13 + 2</div>
+<p class="lab">fact tables, dimensions and bridge tables in the gold star schema. 66 measures in the Power BI model.</p>
+</div>
+<div class="card" style="background:#0F172A;color:#E2E8F0">
+<div style="font-size:13px;font-weight:700;color:#9FD8EA">PIPELINE V3: ONE COMMAND</div>
+<code style="display:block;margin-top:10px;font-size:12.5px;line-height:1.5;color:#fff;font-family:ui-monospace,Menlo,monospace">EXEC etl.usp_run_pipeline<br>@source_file = N'new_file.csv';</code>
+<p class="lab" style="color:#CBD5E1">Logging, row-count checks, a lock and safe re-runs.</p>
+</div>
+</div>
+</div>
+
+<div>
+<p class="st">What the data says</p>
+<h2 class="sh">Six findings from the dashboards</h2>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
+
+<div class="card">
+<div class="big" style="color:#1E3A5F">30.2%</div>
+<p class="lab">Costs as a share of charges. Charges are list prices, not revenue.</p>
+<div class="row"><b>Charges</b><div class="tk"><i style="width:100%;background:#9FB3C8"></i></div><em>$555.5bn</em></div>
+<div class="row"><b>Costs</b><div class="tk"><i style="width:30.2%;background:#1E3A5F"></i></div><em>$168.0bn</em></div>
+</div>
+
+<div class="card">
+<div class="big" style="color:#0E7490">$9.8k → $56k</div>
+<p class="lab">Average cost per discharge climbs steeply with severity; stays go from 3 to 14 days.</p>
+<div class="row"><b>Minor</b><div class="tk"><i style="width:17.4%;background:#0E7490"></i></div><em>$9,777</em></div>
+<div class="row"><b>Extreme</b><div class="tk"><i style="width:100%;background:#0E7490"></i></div><em>$56,167</em></div>
+</div>
+
+<div class="card">
+<div class="big" style="color:#1E3A5F">16% vs 27%</div>
+<p class="lab">New York County: share of all discharges against share of total cost ($45.8bn of $168.0bn).</p>
+<div class="row"><b>Discharges</b><div class="tk"><i style="width:16%;background:#0E7490"></i></div><em>16%</em></div>
+<div class="row"><b>Cost</b><div class="tk"><i style="width:27%;background:#1E3A5F"></i></div><em>27%</em></div>
+</div>
+
+<div class="card">
+<div class="big" style="color:#0E7490">60.7%</div>
+<p class="lab">Emergency share of discharges. Emergency stays run longer than the rest.</p>
+<div class="row"><b>Emergency</b><div class="tk"><i style="width:100%;background:#B45309"></i></div><em>5.9 days</em></div>
+<div class="row"><b>Other</b><div class="tk"><i style="width:83%;background:#B45309"></i></div><em>4.9 days</em></div>
+</div>
+
+<div class="card">
+<div class="big" style="color:#1E3A5F">83%</div>
+<p class="lab">of discharges are in not-for-profit facilities: 7.29M, across 173 facilities. Municipal cost the most per case ($27,957).</p>
+<div class="tk" style="margin-top:12px"><i style="width:83%;background:#1E3A5F"></i></div>
+</div>
+
+<div class="card">
+<div class="big" style="color:#0E7490">+14.7%</div>
+<p class="lab">Costs in 2021 against 2020, while discharges grew 4.5%. Average cost per case rose every year, $16,596 to $21,961.</p>
+<div class="row"><b>Costs</b><div class="tk"><i style="width:100%;background:#1E3A5F"></i></div><em>+14.7%</em></div>
+<div class="row"><b>Discharges</b><div class="tk"><i style="width:30.6%;background:#0E7490"></i></div><em>+4.5%</em></div>
+</div>
+
+</div>
+</div>
+
+<div>
+<p class="st">The report</p>
+<h2 class="sh">Ten connected Power BI pages</h2>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px">
+<div class="pg"><i>1</i>Executive Overview</div>
+<div class="pg"><i>2</i>Cost and Charges</div>
+<div class="pg"><i>3</i>Length of Stay and Admission</div>
+<div class="pg"><i>4</i>Demographics and Payment</div>
+<div class="pg"><i>5</i>Diagnosis and Procedure</div>
+<div class="pg"><i>6</i>Severity and Complexity</div>
+<div class="pg"><i>7</i>Facility and Geography</div>
+<div class="pg"><i>8</i>Ownership and Operators</div>
+<div class="pg"><i>9</i>Neonatal Care</div>
+<div class="pg"><i>10</i>Trends and Forecasting</div>
+</div>
+<p class="lab" style="margin-top:12px">Year and County filters are synced across all ten pages. Every page opens with a decision question.</p>
+</div>
+
+<div style="background:#0F172A;border-radius:18px;padding:34px 36px;color:#fff;display:grid;grid-template-columns:1fr 1.3fr;gap:36px;align-items:center">
+<div>
+<p class="st" style="color:#9FD8EA">Bonus model</p>
+<h2 style="margin:0 0 10px;font-size:30px;font-weight:800">Can we predict length of stay?</h2>
+<p style="margin:0;font-size:14px;line-height:1.5;color:#CBD5E1">LightGBM, tested on 88,138 rows it never saw. It is an analysis and planning aid.</p>
+</div>
+<div style="font-size:13px;color:#E2E8F0">
+<div style="font-weight:700;color:#9FD8EA;margin-bottom:6px">MEAN ABSOLUTE ERROR, DAYS (LOWER IS BETTER)</div>
+<div class="row" style="color:#E2E8F0"><b style="width:110px">LightGBM</b><div class="tk" style="background:#334155"><i style="width:73.4%;background:#38BDF8"></i></div><em style="color:#fff">2.62</em></div>
+<div class="row" style="color:#E2E8F0"><b style="width:110px">Median by age</b><div class="tk" style="background:#334155"><i style="width:100%;background:#94A3B8"></i></div><em style="color:#fff">3.57</em></div>
+<div style="display:flex;gap:28px;margin-top:18px">
+<div><div class="big" style="font-size:36px;color:#38BDF8">1.06</div><div style="font-size:12px;margin-top:4px">days median error<br>(baseline 2.0)</div></div>
+<div><div class="big" style="font-size:36px;color:#38BDF8">0.41</div><div style="font-size:12px;margin-top:4px">R² score<br>(baseline −0.06)</div></div>
+</div>
+</div>
+</div>
+
+<div>
+<p class="st">The team</p>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:10px">
+<div class="card tm"><b>Hamza</b><span>Team leader. Bronze, Power Query, Power Pivot, semantic model, incremental SQL, ML model, 2 dashboards</span></div>
+<div class="card tm"><b>Mohamed Rashed</b><span>Data, bronze, docs, final one-command pipeline</span></div>
+<div class="card tm"><b>Seif Elden</b><span>Staging layer, 2 dashboards</span></div>
+<div class="card tm"><b>Mohamed Abd El Qader</b><span>Silver layer, the hardest one, 2 dashboards</span></div>
+<div class="card tm"><b>Taqey</b><span>Gold layer and finished warehouse, 2 dashboards</span></div>
+</div>
+</div>
+
+<div style="margin-top:auto;padding:0 0 34px;font-size:12.5px;line-height:1.5;color:#334155">
+Decision support, not diagnosis: the dashboards describe patterns in de-identified data and do not prove causes. Source: NYS DOH SPARCS de-identified inpatient discharges, 2018–2021. Rankings include groups with 100+ discharges.
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":2200}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
