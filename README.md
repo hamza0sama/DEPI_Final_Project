@@ -16,6 +16,12 @@ clinical diagnoses or prove that one factor causes another.
 
 **Team skills dynamix** | DEPI Group ALX5_DAT3_S3 | Data Analytics - Professional Data Analyst
 
+## Project at a glance
+
+![CareLens project infographic](./CareLens%20Infographic/CareLens_Infographic.png)
+
+One-slide summary of the whole project (16:9). PowerPoint version: [CareLens_Infographic.pptx](./CareLens%20Infographic/CareLens_Infographic.pptx).
+
 ## Team and contributions
 
 | Member | Contribution |
@@ -194,6 +200,7 @@ project.
 ```text
 .
 |-- Documentation/                  # SPARCS and CCSR reference files, data source lists
+|-- CareLens Infographic/           # One-slide project infographic (PNG and PPTX)
 |-- Plan & presentation/
 |   |-- new/                        # Final storytelling decks and scripts (English and Arabic)
 |   `-- old/                        # Earlier data story and dashboard build guide
@@ -226,6 +233,7 @@ The final presentation material is in [`Plan & presentation/new`](./Plan%20%26%2
 It is built on the ten dashboard pages: every dashboard number in it is read
 from the Power BI report.
 
+- Project infographic, one slide: [PNG](./CareLens%20Infographic/CareLens_Infographic.png) | [PPTX](./CareLens%20Infographic/CareLens_Infographic.pptx)
 - Storytelling deck, 23 slides (English): [CareLens Storytelling Deck (English) (1).pptx](./Plan%20%26%20presentation/new/CareLens%20Storytelling%20Deck%20%28English%29%20%281%29.pptx)
 - Storytelling script, 25 minutes, speaker by speaker (English): [docx](./Plan%20%26%20presentation/new/CareLens%20Storytelling%20Script%20%28English%29.docx) | [pdf](./Plan%20%26%20presentation/new/CareLens%20Storytelling%20Script%20%28English%29.pdf)
 - Arabic deck: `CareLens عرض الحكاية (عربي) (1).pptx` (editable) and `CareLens عرض الحكاية (عربي).pptx` (image-only)

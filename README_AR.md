@@ -14,6 +14,12 @@ Power BI فيه عشر صفحات لوحات، وموديل machine learning ب�
 
 **فريق skills dynamix** | مجموعة DEPI ALX5_DAT3_S3 | Data Analytics - Professional Data Analyst
 
+## المشروع في نظرة
+
+![إنفوجرافيك مشروع CareLens](./CareLens%20Infographic/CareLens_Infographic.png)
+
+ملخص المشروع كله في سلايد واحد (16:9). نسخة PowerPoint: [CareLens_Infographic.pptx](./CareLens%20Infographic/CareLens_Infographic.pptx).
+
 ## الفريق والمساهمات
 
 | العضو | المساهمة |
@@ -181,6 +187,7 @@ power BI/CareLens_Power_BI_Project (3)/Final Project.SemanticModel/.pbi/
 ```text
 .
 |-- Documentation/                  # ملفات SPARCS وCCSR المرجعية وقوايم مصادر البيانات
+|-- CareLens Infographic/           # إنفوجرافيك المشروع في سلايد واحد (PNG وPPTX)
 |-- Plan & presentation/
 |   |-- new/                        # عروض وسكريبتات الحكاية النهائية (إنجليزي وعربي)
 |   `-- old/                        # الحكاية القديمة ودليل بناء اللوحات
@@ -212,6 +219,7 @@ power BI/CareLens_Power_BI_Project (3)/Final Project.SemanticModel/.pbi/
 مواد العرض النهائية في [`Plan & presentation/new`](./Plan%20%26%20presentation/new). وهي مبنية على
 صفحات اللوحات العشرة: كل رقم لوحات فيها مقروء من تقرير Power BI.
 
+- إنفوجرافيك المشروع، سلايد واحد: [PNG](./CareLens%20Infographic/CareLens_Infographic.png) | [PPTX](./CareLens%20Infographic/CareLens_Infographic.pptx)
 - عرض الحكاية، 23 سلايد (عربي، قابل للتعديل): [CareLens عرض الحكاية (عربي) (1).pptx](./Plan%20%26%20presentation/new/CareLens%20%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%28%D8%B9%D8%B1%D8%A8%D9%8A%29%20%281%29.pptx)
 - عرض الحكاية (عربي، صور فقط): `CareLens عرض الحكاية (عربي).pptx`
 - سكريبت العرض (25 دقيقة، متحدث بمتحدث، عربي): [docx](./Plan%20%26%20presentation/new/CareLens%20%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%28%D8%B9%D8%B1%D8%A8%D9%8A%29.docx) | [pdf](./Plan%20%26%20presentation/new/CareLens%20%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA%20%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%8A%D8%A9%20%28%D8%B9%D8%B1%D8%A8%D9%8A%29.pdf)
