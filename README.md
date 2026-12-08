@@ -29,7 +29,7 @@ One-slide summary of the whole project (16:9). PowerPoint version: [CareLens_Inf
 | **Hamza** (team leader) | Guided the plan from A to Z and gave feedback to the whole team. Created the first project layout in the Git repository. Worked on the bronze layer with Mohamed Rashed. Created the Power BI semantic model, 2 dashboards, and the base of the presentation (current schema and the questions answered). Built the incremental SQL version. Built the bonus length-of-stay model and cleaned the data in Python for it. Merged everyone's work into the final repository. |
 | **Mohamed Rashed** | Researched and found the data. Worked on the bronze layer with Hamza. Helped decide how the data is normalized and gave feedback on the silver layer. Wrote the READMEs and the data documentation, including the data dictionary. Organized the final project layout. Created 2 dashboards. Created the initial presentation plan. Collected each member's documentation to build the story. Built the final incremental SQL pipeline (`sql pipelines/incremental_pipeline`). |
 | **Seif Elden** | Created the staging layer (the layer before bronze). Created 2 dashboards. |
-| **Mohamed Abd El Qader** | Created the silver layer, the hardest layer because of the cleaning and transformations. It needed some fixes in bronze from Hamza and Mohamed Rashed. Created 2 dashboards. |
+| **Mohamed Abd El Qader** | Created the silver layer, the cleaning and transformations. It needed some fixes in bronze from Hamza and Mohamed Rashed. Created 2 dashboards. |
 | **Taqey** | Created the gold layer (the final layer after silver) and finalized the warehouse. Created 2 dashboards. |
 
 Everyone chose the unified dashboard style together, documented their own work,
@@ -45,7 +45,7 @@ of the team.
       |
       v
  staging.RawData --> bronze.encounters --> silver.HospitalDischarges + silver dimensions --> gold star schema --> Power BI
-   (Seif)            (Hamza + Rashed)       (Mohamed Abd El Qader)                           (Taqey)             (everyone)
+   (Seif + Hamza)            (Hamza + Rashed)       (Mohamed Abd El Qader + Hamza)              (Taqey)          (everyone)
 ```
 
 ### 1. Collecting the data
